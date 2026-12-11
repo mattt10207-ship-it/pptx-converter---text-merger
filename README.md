@@ -2,6 +2,8 @@
 
 A small Python utility for extracting text from PowerPoint presentations and merging text files into one document.
 
+Built to preprocess multi-slide lecture decks into unified plain-text documents, optimizing context input for AI-assisted summarization and note-taking.
+
 ## Features
 
 - Extract slide text and optional speaker notes from `.pptx` files.
